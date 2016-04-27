@@ -2,7 +2,7 @@
 	- [初始化](/jerrybendy/qiniu-sdk/wiki/基本用法#%E5%88%9D%E5%A7%8B%E5%8C%96)
 	- [基本输出](/jerrybendy/qiniu-sdk/wiki/基本用法#%E5%9F%BA%E6%9C%AC%E8%BE%93%E5%87%BA)
 	- [推荐的使用方法](/jerrybendy/qiniu-sdk/wiki/基本用法#%E6%8E%A8%E8%8D%90%E7%9A%84%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
-+ [文件访问](#文件访问)
++ [文件访问](/jerrybendy/qiniu-sdk#%E6%96%87%E4%BB%B6%E8%AE%BF%E9%97%AE)
     - [生成访问链接](#生成访问链接)
     - [生成下载链接/可选参数](#生成下载链接/可选参数)
     - [获取文件内容](#获取文件内容)
